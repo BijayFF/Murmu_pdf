@@ -235,11 +235,11 @@
     $("convertBtn").disabled = true;
     try {
       let result, name;
-      if (state.tool === "image-pdf") { result = await makeImagePdf(); name = "images-to-pdf.pdf"; }
-      if (state.tool === "merge") { result = await mergePdfs(); name = "merged-document.pdf"; }
-      if (state.tool === "split") { result = await splitPdf(); name = "extracted-pages.pdf"; }
-      if (state.tool === "rotate") { result = await rotatePdf(); name = "rotated-document.pdf"; }
-      if (state.tool === "compress") { result = await compressPdf(); name = "optimized-document.pdf"; }
+      if (state.tool === "image-pdf") { result = await makeImagePdf(); name = "images-to-pdf[@Bij4y].pdf"; }
+      if (state.tool === "merge") { result = await mergePdfs(); name = "merged-document[@Bij4y].pdf"; }
+      if (state.tool === "split") { result = await splitPdf(); name = "extracted-pages[@Bij4y].pdf"; }
+      if (state.tool === "rotate") { result = await rotatePdf(); name = "rotated-document[@Bij4y].pdf"; }
+      if (state.tool === "compress") { result = await compressPdf(); name = "optimized-document[@Bij4y].pdf"; }
       if (state.tool === "pdf-images") {
         const images = await pdfToImages();
         await downloadImages(images);
