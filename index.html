@@ -12,6 +12,80 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
+    
+<!-- CREATOR APPRECIATION DIALOG -->
+<div class="announcement-overlay" id="announcementOverlay">
+    <div class="announcement-dialog">
+
+        <div class="announcement-top">
+            <div class="announcement-icon instagram-icon">
+                <span>◎</span>
+            </div>
+
+            <button class="announcement-close"
+                    onclick="closeAnnouncement()">&times;</button>
+        </div>
+
+        <div class="announcement-content">
+
+            <span class="announcement-tag">
+                A LITTLE APPRECIATION
+            </span>
+
+            <h2>Enjoying My<br>
+                <span>Work?</span>
+            </h2>
+
+            <p class="announcement-description">
+                Every project takes time, creativity and dedication.
+                If you appreciate my work, your support means a lot
+                and motivates me to create even more.
+            </p>
+
+            <div class="announcement-info">
+                <div class="announcement-info-icon">♥</div>
+                <div>
+                    <strong>Support My Work</strong>
+                    <p>Follow me on Instagram and be part of my journey.</p>
+                </div>
+            </div>
+
+            <div class="announcement-actions">
+
+                <a class="announcement-primary instagram-button"
+                   href="https://www.instagram.com/_bhak__bsdk"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <span>◎</span> Follow on Instagram ↗
+                </a>
+
+                <button class="announcement-secondary"
+                        onclick="closeAnnouncement()">
+                    Maybe later
+                </button>
+
+            </div>
+        </div>
+
+        <div class="announcement-footer">
+            <span>MADE WITH ♥ BY <b>BIJ∆Y</b></span>
+            <span>CREATOR SUPPORT</span>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function closeAnnouncement() {
+    const dialog = document.getElementById('announcementOverlay');
+    dialog.classList.add('announcement-hide');
+
+    setTimeout(() => {
+        dialog.style.display = 'none';
+    }, 300);
+}
+</script>
+
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="topbar">
     <a class="brand" href="#" aria-label="MURMU PDF home"><span class="brand-mark">M</span><span>MURMU <b>PDF</b></span></a>
